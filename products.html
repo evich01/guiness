@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Guinness</title>
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="shortcut icon" href="./images/fav-icon.png" type="image/x-icon">
+
+</head>
+<body>
+    <header class="navbar-placeholder"></header>
+
+    <main>
+        <h1>Our Products</h1>
+        <section class="products-grid">
+
+        </section>
+    </main>
+
+    <div id="productModal" class="modal" style="display: none;">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <div class="modal-image-container">
+            <img id="modalProductImage" src="" alt="Product Image" class="modal-image">
+        </div>
+        <div class="modal-text-content">
+            <h2 id="modalProductName" class="modal-title"></h2>
+            <p id="modalProductDescription" class="modal-description"></p>
+            <div class="product-details">
+                <div class="detail-row">
+                    <p class="detail-label"><strong>Introduced:</strong></p>
+                    <p id="modalProductIntroDate" class="detail-value"></p>
+                </div>
+                <div class="detail-row">
+                    <p class="detail-label"><strong>Customer Rating:</strong></p>
+                    <p id="modalProductRating" class="detail-value"></p>
+                </div>
+                <div class="detail-row">
+                    <p class="detail-label"><strong>ABV:</strong></p>
+                    <p id="modalProductABV" class="detail-value"></p>
+                </div>
+                <div class="detail-row">
+                    <p class="detail-label"><strong>Style:</strong></p>
+                    <p id="modalProductStyle" class="detail-value"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer-placeholder"></footer>
+<script src="./js/product.js"></script>
+<script src="./js/script.js"></script>  
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guinness - Official Website</title>
+    <link rel="shortcut icon" href="./images/fav-icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar-placeholder"></header>
+
+    <!-- Age Gate Modal -->
+    <div class="age-gate">
+        <div class="age-gate-content">
+            <div class="logo">
+                <img src="./images/guinness-logo.svg" alt="Guinness Official Logo">
+            </div>
+            <h2>It is a pleasure to have you here <br>But first,we must check if you are over 18</h2>
+            <div id="age-gate-error" class="error-message" role="alert" aria-live="assertive"></div>
+            <div class="age-gate-form">
+                <label for="birth-day">Day</label>
+                <input type="number" id="birth-day" placeholder="Day" min="1" max="31" required>
+                <label for="birth-month">Month</label>
+                <input type="number" id="birth-month" placeholder="Month" min="1" max="12" required>
+                <label for="birth-year">Year</label>
+                <input type="number" id="birth-year" placeholder="Birth Year" min="1900" required>
+            </div>
+            <button>ENTER</button>
+            <label class="remember-me">
+                <input type="checkbox" id="remember-me">
+                Remember me on this device (unless shared)
+            </label>
+            <p class="responsibility-text">This info is all part of our commitment to responsible drinking</p>
+            <p class="drinkiq-text"><a href="./drinkiq.html">DRINKiQ</a></p>
+            <p class="location-text">GHANA</p>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Welcome to Guinness</h1>
+            <p>Discover the bold taste of our iconic beers</p>
+            <a href="#products" class="cta-button">Explore Now</a>
+        </div>
+    </section>
+
+    <!-- Carousel Section -->
+    <section class="carousel-section" id="carousel">
+        <h2>Featured Beers</h2>
+        <div class="carousel-container" role="region" aria-label="Featured Beers Carousel">
+            <button class="prev-button" aria-label="Previous slide">&#8592;</button>
+            <div class="carousel-slide" data-index="0">
+                <img src="./images/draught.png" alt="Guinness Draught Beer" loading="lazy"
+                    onerror="this.src='./images/fallback.png'">
+                <h3>Guinness Draught</h3>
+                <p>Rich and creamy with a velvety finish.</p>
+            </div>
+            <div class="carousel-slide" data-index="1">
+                <img src="./images/foreign_extra.png" alt="Guinness Foreign Extra Beer"
+                    loading="lazy" onerror="this.src='./images/fallback.png'">
+                <h3>Guinness Foreign Extra</h3>
+                <p>Bold and intense with a robust flavor.</p>
+            </div>
+            <div class="carousel-slide" data-index="2">
+                <img src="./images/africa_special.png" alt="Guinness Africa Special"
+                    loading="lazy" onerror="this.src='./images/fallback.png'">
+                <h3>Guinness Africa Special</h3>
+                <p>A unique blend crafted for African taste.</p>
+            </div>
+            <div class="carousel-slide" data-index="3">
+                <img src="./images/malta_guinness.png" alt="Malta Guinness"
+                    loading="lazy" onerror="this.src='./images/fallback.png'">
+                <h3>Malta Guinness</h3>
+                <p>A non-alcoholic malt drink full of goodness.</p>
+            </div>
+            <button class="next-button" aria-label="Next slide">&#8594;</button>
+        </div>
+        <div class="carousel-thumbnails">
+            <img class="thumbnail" src="./images/draught.png"
+                alt="Guinness Draught Thumbnail" data-index="0" loading="lazy">
+            <img class="thumbnail" src="./images/foreign_extra.png"
+                alt="Guinness Foreign Extra Thumbnail" data-index="1" loading="lazy">
+            <img class="thumbnail" src="./images/africa_special.png"
+                alt="Guinness Africa Special Thumbnail" data-index="2" loading="lazy">
+            <img class="thumbnail" src="./images/malta_guinness.png" alt="Malta Guinness Thumbnail"
+                data-index="3" loading="lazy">
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <h2>Our Beers</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="./images/draught.png" alt="Guinness Draught"
+                    data-index="0" loading="lazy" onerror="this.src='./images/fallback.png'">
+                <h3>Guinness Draught</h3>
+                <p>Rich and creamy with a velvety finish.</p>
+            </div>
+            <div class="product-card">
+                <img src="./images/foreign_extra.png" alt="Guinness Foreign Extra"
+                    data-index="1" loading="lazy" onerror="this.src='./images/fallback.png'">
+                <h3>Guinness Foreign Extra</h3>
+                <p>Bold and intense with a robust flavor.</p>
+            </div>
+            <div class="product-card">
+                <img src="./images/africa_special.png" alt="Guinness Africa Special"
+                    data-index="2" loading="lazy" onerror="this.src='./images/fallback.png'">
+                <h3>Guinness Africa Special</h3>
+                <p>A unique blend crafted for African taste.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="story" id="story">
+        <h2>Our Story</h2>
+        <p>Founded in 1759 by Arthur Guinness, our brewery has been crafting iconic beers for over two centuries. From
+            the heart of Dublin, Guinness has become a global symbol of quality and tradition.</p>
+        <p>Our commitment to innovation and craftsmanship ensures every pint tells a story of heritage and passion.</p>
+        <a href="./about.html" class="cta-button">Read More</a>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop" id="shop">
+        <h2>Shop Guinness</h2>
+        <div class="shop-grid">
+            <div class="shop-item">
+                <img src="./images/guiness_glass.png" alt="Guinness Pint Glass"
+                    data-index="0" loading="lazy" onerror="this.src='./images/fallback.png'">
+                <h3>Guinness Pint Glass</h3>
+                <p>Perfect for enjoying your favorite stout.</p>
+            </div>
+            <div class="shop-item">
+                <img src="./images/guinness_cap.png" alt="Guinness Cap"
+                    data-index="1" loading="lazy" onerror="this.src='./images/fallback.png'">
+                <h3>Guinness Cap</h3>
+                <p>Show your love for Guinness in style.</p>
+            </div>
+            <div class="shop-item">
+                <img src="./images/draught_can.png" alt="Guinness Draught Can"
+                    data-index="2" loading="lazy" onerror="this.src='./images/fallback.png'">
+                <h3>Guinness Draught Can</h3>
+                <p>Enjoy the perfect pour at home.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics" id="statistics">
+        <div class="stats-container">
+            <div class="stat-item">
+                <h3>Total Customers</h3>
+                <div class="counter" data-target="1000000">0</div>
+                <p>Satisfied Customers Worldwide</p>
+            </div>
+            <div class="stat-item">
+                <h3>Global Branches</h3>
+                <div class="counter" data-target="150">0</div>
+                <p>Locations Worldwide</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-form" id="contact">
+        <h2>Send Us a Message</h2>
+        <p>Have a question or want to learn more about Guinness? Get in touch with us!</p>
+        <form action="#" method="post">
+            <label for="name">Your Name</label>
+            <input type="text" name="name" id="name" required>
+            <label for="email">Your Email</label>
+            <input type="email" name="email" id="email" required>
+            <label for="message">Your Message</label>
+            <textarea name="message" id="message" rows="5" required></textarea>
+            <div id="form-message"></div>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer class="footer-placeholder"></footer>
+    <noscript>
+    <style>
+        .navbar-placeholder, .footer-placeholder { display: block !important; }
+        .age-gate { display: flex !important; }
+        .carousel-section, .counter { display: none !important; }
+    </style>
+    <div class="noscript-warning">
+        <p>JavaScript is disabled in your browser. Some features may not work properly.</p>
+    </div>
+</noscript>
+<script src="./js/script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="./js/contact-us.js"></script>
+    <script src="./js/cookie-consent.js"></script>
+    <script>
+        document.getElementById('birth-year').max = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
