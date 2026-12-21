@@ -1,0 +1,66 @@
+@import url("./styles.css");
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 20vh;
+}
+
+.terms {
+    max-width: 800px;
+    margin: var(--spacing-md) auto;
+    padding: 0 var(--spacing-sm);
+}
+
+.terms h2 {
+    font-size: 2rem;
+    color: var(--accent-color);
+    text-align: center;
+    margin-bottom: var(--spacing-sm);
+}
+
+.terms p {
+    color: var(--text-color);
+    line-height: 1.6;
+    margin-bottom: var(--spacing-sm);
+    text-align: center;
+}
+
+.terms-content {
+    background: var(--primary-color);
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.terms-content h3 {
+    font-size: 1.5rem;
+    color: var(--text-color);
+    margin: var(--spacing-md) 0 var(--spacing-sm);
+    text-align: center;
+}
+
+.terms-content a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.terms-content a:hover,
+.terms-content a:focus {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .terms {
+        padding: 0 var(--spacing-sm);
+    }
+
+    .terms h2 {
+        font-size: 1.75rem;
+    }
+
+    .terms-content {
+        padding: var(--spacing-sm);
+    }
+}

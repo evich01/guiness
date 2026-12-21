@@ -1,0 +1,49 @@
+@import url("./styles.css");
+
+.careers-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--spacing-md);
+}
+
+.job-listing {
+    background: var(--secondary-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.job-listing:hover,
+.job-listing:focus {
+    box-shadow: 0 8px 16px var(--accent-color);
+    transform: scale(1.05);
+}
+
+.job-listing h2 {
+    color: var(--accent-color);
+    margin-bottom: var(--spacing-sm);
+}
+
+.location {
+    color: var(--secondary-text-color);
+    font-style: italic;
+    margin-bottom: var(--spacing-sm);
+}
+
+.description {
+    line-height: 1.6;
+    margin-bottom: var(--spacing-md);
+    color: var(--text-color);
+}
+
+@media (max-width: 768px) {
+    .careers-content {
+        padding: var(--spacing-sm);
+    }
+
+    .job-listing {
+        padding: var(--spacing-sm);
+    }
+}

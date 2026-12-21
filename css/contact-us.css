@@ -1,0 +1,109 @@
+@import url("./styles.css");
+
+header {
+    width: 100vw;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+    min-height: 100vh;
+    padding: 10%;
+    margin-top: 10vh;
+}
+
+.contact-form,
+.company-info {
+    padding: var(--spacing-lg);
+    margin: 0 auto;
+    width: 100%;
+    max-width: 800px;
+    background-color: var(--secondary-color);
+    border-radius: var(--border-radius);
+    min-height: fit-content;
+}
+
+.contact-form:hover,
+.company-info:hover {
+    box-shadow: 0 8px 16px var(--accent-color);
+}
+
+.company-info {
+    margin-bottom: var(--spacing-md);
+    min-height: fit-content;
+}
+
+.company-info h2 {
+    color: var(--accent-color);
+    margin-bottom: var(--spacing-sm);
+}
+
+.company-info p {
+    font-size: 18px;
+    margin: var(--spacing-sm) 0;
+    color: var(--text-color);
+}
+
+.submission-message {
+    padding: var(--spacing-sm);
+    border-radius: var(--border-radius);
+    margin: var(--spacing-sm) 0;
+    text-align: center;
+    animation: slideUp 0.3s ease-out;
+    position: fixed;
+    top: var(--spacing-sm);
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    min-width: 300px;
+}
+
+.submission-error,
+.submission-success {
+    background-color: var(--primary-color);
+    color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+    box-shadow: var(--box-shadow);
+}
+
+@keyframes slideUp {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+
+    .contact-form,
+    .company-info {
+        padding: var(--spacing-md);
+    }
+
+    .company-info h2 {
+        font-size: 24px;
+    }
+
+    .company-info p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-form,
+    .company-info {
+        padding: var(--spacing-sm);
+    }
+
+    .company-info h2 {
+        font-size: 20px;
+    }
+
+    .company-info p {
+        font-size: 14px;
+    }
+}

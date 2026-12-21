@@ -1,0 +1,39 @@
+@import url("./styles.css");
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 15vh;
+}
+
+.privacy-policy {
+    padding: var(--spacing-md);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.privacy-policy h1 {
+    color: var(--accent-color);
+    margin-bottom: var(--spacing-md);
+    text-align: center;
+}
+
+.privacy-policy h2 {
+    color: var(--accent-color);
+    margin: var(--spacing-sm) 0;
+}
+
+.privacy-policy p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: var(--spacing-sm);
+    color: var(--text-color);
+}
+
+@media (max-width: 768px) {
+    .privacy-policy {
+        padding: var(--spacing-sm);
+    }
+}
