@@ -11,7 +11,7 @@ const products = window.products || [
     {
         id: 2,
         name: 'Guinness Foreign Extra Stout',
-        image: './images/foreign_extra.png',
+        image: './images/foreign_extra.PNG',
         price: '$6.99',
         description: 'The classic Guinness Foreign Extra Stout with rich, bold flavor.'
     },

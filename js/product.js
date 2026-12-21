@@ -11,7 +11,7 @@ const products = [
     },
     {
         name: 'Guinness Foreign Extra Stout',
-        image: './images/foreign_extra.png',
+        image: './images/foreign_extra.PNG',
         description: 'A stronger, richer stout with a distinctive hop character, specially brewed for international markets.',
         introDate: '1801',
         rating: '4.6/5',
